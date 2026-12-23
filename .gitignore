@@ -1,0 +1,11 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+.positai
+.DS_Store
+/.quarto/
+_site/
+docs/
+**/*.quarto_ipynb
+_data/sleep-screen-199/*

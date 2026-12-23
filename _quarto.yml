@@ -1,0 +1,134 @@
+project:
+  type: website
+  output-dir: docs
+
+brand: _brand.yml
+
+website:
+  title: "STA 199CCL"
+  llms-txt: true
+  draft-mode: unlinked
+  page-navigation: true
+  description: "Homepage for STA 199CCL - Introduction to Data Science at Duke University, Spring 2027."
+  site-url: "https://sta199-s27.github.io/"
+
+  repo-url: https://github.com/sta199-s27/sta199-s27.github.io/
+  repo-actions: [edit, issue]
+
+  open-graph: true
+
+  sidebar:
+    background: "#133955"
+    logo: "img/logo.png"
+    logo-alt: "STA 199CCL course logo"
+    pinned: true
+    align: center
+    tools:
+      - icon: github
+        href: https://github.com/sta199-s27
+        text: "GitHub organization"
+      - icon: code-square
+        href: https://cmgr.oit.duke.edu/containers/sta199
+        text: "Positron containers"
+      - icon: life-preserver
+        text: Support
+        menu:
+          - icon: person-raised-hand
+            text: Office hours
+            href: https://docs.google.com/spreadsheets/d/1ecv7aJCSpDThmbBXkY3AkkpNKSyu4ISAlDXSjZx-WQA/edit?usp=sharing
+          - icon: people-fill
+            text: Help from humans (Ed Discussion)
+            href: https://edstem.org/us/courses/101308/discussion
+      - icon: file-check-fill
+        text: "Canvas"
+        menu:
+          - icon: megaphone-fill
+            text: Announcements
+            url: https://canvas.duke.edu/courses/82840/announcements
+          - icon: file-arrow-up-fill
+            text: Gradescope
+            url: https://www.gradescope.com/courses/1350518
+          - icon: alphabet-uppercase
+            text: Gradebook
+            url: https://canvas.duke.edu/courses/82840/gradebook
+
+    style: docked
+    search: true
+    collapse-level: 1
+    contents:
+      - section: "Course information"
+        contents:
+          - href: course-overview.qmd
+            text: Overview
+          - href: course-syllabus.qmd
+            text: Syllabus
+          - href: course-support.qmd
+            text: Support
+          - href: course-team.qmd
+            text: Team
+          - href: index.qmd
+            text: Schedule
+          - href: course-links.qmd
+            text: Useful links
+          - href: course-faq.qmd
+            text: FAQ
+      - section: "Computing"
+        contents:
+          - href: computing-access.qmd
+            text: Access
+          - href: computing-code-alongs.qmd
+            text: Code alongs
+          - href: computing-cheatsheets.qmd
+            text: Cheatsheets
+          - href: computing-troubleshooting.qmd
+            text: Troubleshooting
+      - section: "Project"
+        contents:
+          - href: project/description.qmd
+            text: Description
+          - href: project/1-working-collaboratively.qmd
+            text: Milestone 1
+          - href: project/2-proposal.qmd
+            text: Milestone 2
+          - href: project/3-improvement-progress-I.qmd
+            text: Milestone 3
+          - href: project/4-peer-review.qmd
+            text: Milestone 4
+          - href: project/5-improvement-progress-II.qmd
+            text: Milestone 5
+          - href: project/6-presentation.qmd
+            text: Milestone 6     
+          - href: project/7-writeup.qmd
+            text: Milestone 7    
+          - href: project/tips-resources.qmd
+            text: Tips + resources
+      - lab.qmd
+      - hw.qmd
+      - ae.qmd
+      - exam-review.qmd
+            
+  page-footer:
+    background: "#133955"
+    left: "&copy; Copyright 2026, Mine Çetinkaya-Rundel, Mary Knox"
+    right: 'This page is built with [{{< fa heart >}}]{style="color:#FFBE98;" aria-hidden="true"} and [Quarto](https://quarto.org/).'
+    
+format: 
+  html:
+    mainfont: Atkinson Hyperlegible
+    highlight-style: a11y-light
+    linkcolor: "#133955"
+    lightbox: true
+
+theme:
+  light: [cosmo, style/sta199.scss]
+  dark: [cosmo, style/sta199.scss, style/dark.scss]
+
+toc: true
+code-copy: hover
+code-link: true
+code-overflow: wrap
+
+execute:
+  freeze: auto
+
+editor: source
